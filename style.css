@@ -1,0 +1,164 @@
+html,body{
+margin:0 ;
+padding:0;
+background:#0b0b0b;
+font-family:Arial;
+color:white;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    background: #0c0909;
+    padding: 15px 0;
+}
+
+.logo {
+    font-size: 24px; /* كبرت الخط قليلاً ليكون أوضح */
+    font-weight: 800;
+    color: #ff1e1e !important; /* اللون الأحمر */
+    text-decoration: none; /* لإزالة الخط تحت الكلمة */
+}
+
+/* NAV BUTTONS */
+
+.nav-btn{
+
+background:linear-gradient(45deg,#d4af37,#ffd700);
+color:#ff1e1e !important;
+
+margin-right:12px;
+padding:7px 18px;
+
+border-radius:20px;
+font-weight:600;
+
+transition:0.3s;
+}
+
+/* HOVER */
+
+.nav-btn:hover{
+
+background:#ff3232;
+
+color:black !important;
+
+box-shadow:0 0 12px #ff3232;
+
+transform:translateY(-2px);
+
+}
+
+
+
+/* HERO */
+
+.hero{
+background:linear-gradient(135deg,#0c0909,#8b0000);
+padding:120px 0;
+border-bottom-left-radius:80px;
+border-bottom-right-radius:80px;
+}
+
+.hero h1{
+font-size:48px;
+font-weight:800;
+margin-bottom:20px;
+color:white;
+}
+
+.hero h6{
+color:white;
+}
+
+.hero p{
+color:white;
+}
+.img-_-logo {
+    width:125px;
+animation:float 3s ease-in-out infinite;
+}
+.hero-img{
+width:300px;
+animation:float 3s ease-in-out infinite;
+}
+
+/* FLOAT */
+
+@keyframes float{
+
+0%{transform:translateY(0px);}
+50%{transform:translateY(-15px);}
+100%{transform:translateY(0px);}
+
+}
+
+/* SEARCH */
+
+.search-box{
+margin-top:25px;
+}
+
+.search-box input{
+padding:12px;
+border:none;
+border-radius:25px;
+width:230px;
+}
+
+.search-box button{
+padding:12px 20px;
+border:none;
+background:#ff1e1e;
+color:white;
+border-radius:25px;
+margin-left:10px;
+}
+
+/* TRENDING */
+
+.trending{
+background:#0b0b0b;
+padding:100px 0;
+}
+
+.trend-title{
+color:#ff0000;
+}
+
+.view-btn{
+background:#ff1e1e;
+border:none;
+}
+
+/* GAME CARD */
+
+.game-card{
+background:#161616;
+padding:25px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,0.6);
+transition:0.35s;
+cursor:pointer;
+}
+
+.game-card:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 15px 35px rgba(255,0,0,0.4);
+}
+
+.game-card img{
+width:80px;
+margin-bottom:10px;
+}
+
+.game-card h6{
+color:#ff4d4d;
+}
+
+.game-card h5{
+color:white;
+}
